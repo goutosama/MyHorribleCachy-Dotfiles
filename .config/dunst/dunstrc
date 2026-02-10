@@ -1,0 +1,25 @@
+[global]
+corner_radius = 14
+frame_width = 2
+frame_color = "#b4dcff"
+
+background = "#284a78cc"
+foreground = "#eaf6ff"
+
+timeout = 6
+padding = 12
+horizontal_padding = 14
+
+separator_color = frame
+
+font = Segoe UI 10
+
+[urgency_low]
+background = "#284a78aa"
+
+[urgency_normal]
+background = "#285a8acc"
+
+[urgency_critical]
+background = "#703030cc"
+frame_color = "#ff8080"
