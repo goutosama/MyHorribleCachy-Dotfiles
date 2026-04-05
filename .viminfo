@@ -1,4 +1,4 @@
-# Этот viminfo-файл автоматически создан программой Vim 9.1.
+# Этот viminfo-файл автоматически создан программой Vim 9.2.
 # Его можно (осторожно!) редактировать.
 
 # Viminfo version
@@ -12,15 +12,15 @@
 ~h
 # Журнал командной строки (от новых к старым):
 :wq
-|2,0,1770580677,,"wq"
+|2,0,1771622390,,"wq"
+:q
+|2,0,1771585080,,"q"
 :w
-|2,0,1770580675,,"w"
+|2,0,1771411856,,"w"
 :qa
-|2,0,1770578754,,"qa"
+|2,0,1771089709,,"qa"
 :Wq
 |2,0,1770576143,,"Wq"
-:q
-|2,0,1770576126,,"q"
 :q!
 |2,0,1770572998,,"q!"
 :!cat $XDG_HOME
@@ -36,6 +36,132 @@
 
 # Регистры:
 "1	CHAR	0
+	
+	#battery.warning {
+	    background: linear-gradient(to bottom,#ffe480cc,#ffb200cc);
+	}
+	
+	#battery.critical {
+	    background: linear-gradient(to bottom,#ff8a8acc,#cc2020cc);
+	}
+	
+	
+|3,0,1,0,10,0,1770765687,"","#battery.warning {","    background: linear-gradient(to bottom,#ffe480cc,#ffb200cc);","}","","#battery.critical {","    background: linear-gradient(to bottom,#ff8a8acc,#cc2020cc);","}","",""
+"2	CHAR	0
+	* {
+	    border: none;
+	    border-radius: 0;
+	    font-family: "Segoe UI", "Inter", sans-serif;
+	    font-size: 13px;
+	    min-height: 0;
+	}
+	
+	/* ====== MAIN BAR ====== */
+	
+	window#waybar {
+	    background: linear-gradient(
+	        to bottom,
+	        rgba(200, 230, 255, 0.45),
+	        rgba(90, 140, 200, 0.35)
+	    );
+	
+	    border: 1px solid rgba(255,255,255,0.35);
+	
+	    box-shadow:
+	        inset 0 1px 0 rgba(255,255,255,0.7),
+	        inset 0 -1px 0 rgba(0,0,0,0.35),
+	        0 8px 25px rgba(0,0,0,0.45);
+	
+	    margin: 6px;
+	    border-radius: 14px;
+	
+	    backdrop-filter: blur(18px);
+	}
+	
+	/* ===== MODULE CONTAINERS ===== */
+	
+	#workspaces button,
+	#clock,
+	#cpu,
+	#memory,
+	#network,
+	#pulseaudio,
+	#battery,
+	#tray {
+	    background: linear-gradient(
+	        to bottom,
+	        rgba(255,255,255,0.35),
+	        rgba(140,180,240,0.25)
+	    );
+	
+	    border-radius: 10px;
+	
+	    margin: 4px 3px;
+	    padding: 4px 10px;
+|3,0,2,0,50,0,1770765491,"* {","    border: none;","    border-radius: 0;","    font-family: \"Segoe UI\", \"Inter\", sans-serif;","    font-size: 13px;","    min-height: 0;","}","","/* ====== MAIN BAR ====== */","","window#waybar {","    background: linear-gradient(","        to bottom,","        rgba(200, 230, 255, 0.45),","        rgba(90, 140, 200, 0.35)","    );","","    border: 1px solid rgba(255,255,255,0.35);","","    box-shadow:",>46
+|<"        inset 0 1px 0 rgba(255,255,255,0.7),","        inset 0 -1px 0 rgba(0,0,0,0.35),","        0 8px 25px rgba(0,0,0,0.45);","","    margin: 6px;","    border-radius: 14px;","","    backdrop-filter: blur(18px);","}","","/* ===== MODULE CONTAINERS ===== */","","#workspaces button,","#clock,","#cpu,","#memory,","#network,","#pulseaudio,","#battery,","#tray {","    background: linear-gradient(","        to bottom,","        rgba(255,255,255,0.35),","        rgba(140,180,240,0.25)",>8
+|<"    );","","    border-radius: 10px;","","    margin: 4px 3px;","    padding: 4px 10px;"
+"3	CHAR	0
+	* {
+	    font-family: "Segoe UI", "Inter", sans-serif;
+	    font-size: 13px;
+	    color: #eaf6ff;
+	}
+	
+	/* ===== BAR ===== */
+	
+	window#waybar {
+	    background-color: rgba(40,90,140,0.45);
+	
+	    border: 1px solid rgba(180,220,255,0.55);
+	    border-radius: 14px;
+	
+	    box-shadow:
+	        inset 0 1px rgba(255,255,255,0.35),
+	        0 0 18px rgba(90,160,255,0.55);
+	}
+	
+	/* ===== MODULE BLOCKS ===== */
+	
+	#clock,
+	#battery,
+	#network,
+	#pulseaudio,
+	#tray,
+	#cpu,
+	#memory {
+	    background-color: rgba(255,255,255,0.10);
+	
+	    border-radius: 12px;
+	
+	    padding: 4px 12px;
+	    margin: 3px;
+	
+	    border: 1px solid rgba(255,255,255,0.20);
+	
+	    box-shadow:
+	        inset 0 1px rgba(255,255,255,0.25),
+	        0 0 10px rgba(120,190,255,0.45);
+	}
+	
+	/* ===== WORKSPACES ===== */
+	
+	#workspaces button {
+	    background-color: rgba(255,255,255,0.08);
+	
+	    border-radius: 10px;
+	    padding: 3px 10px;
+	    margin: 3px;
+|3,0,3,0,50,0,1770765347,"* {","    font-family: \"Segoe UI\", \"Inter\", sans-serif;","    font-size: 13px;","    color: #eaf6ff;","}","","/* ===== BAR ===== */","","window#waybar {","    background-color: rgba(40,90,140,0.45);","","    border: 1px solid rgba(180,220,255,0.55);","    border-radius: 14px;","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.35),","        0 0 18px rgba(90,160,255,0.55);","}","","/* ===== MODULE BLOCKS ===== */","",>9
+|<"#clock,","#battery,","#network,","#pulseaudio,","#tray,","#cpu,","#memory {","    background-color: rgba(255,255,255,0.10);","","    border-radius: 12px;","","    padding: 4px 12px;","    margin: 3px;","","    border: 1px solid rgba(255,255,255,0.20);","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.25),","        0 0 10px rgba(120,190,255,0.45);","}","","/* ===== WORKSPACES ===== */","","#workspaces button {","    background-color: rgba(255,255,255,0.08);","",>26
+|<"    border-radius: 10px;","    padding: 3px 10px;","    margin: 3px;"
+"4	LINE	0
+	exec-once = hyprpolkitagent
+|3,0,4,1,1,0,1770764167,"exec-once = hyprpolkitagent"
+"5	LINE	0
+	
+|3,0,5,1,1,0,1770581411,""
+"6	CHAR	0
 	* {
 	    font-family: "Segoe UI", "Inter", sans-serif;
 	    font-size: 13px;
@@ -86,19 +212,19 @@
 	
 	    transition: all .15s ease;
 	}
-|3,0,1,0,50,0,1770578768,"* {","    font-family: \"Segoe UI\", \"Inter\", sans-serif;","    font-size: 13px;","    color: #eaf6ff;","}","","/* ===== BAR GLASS ===== */","","window#waybar {","    background: linear-gradient(","        to bottom,","        rgba(120,180,255,0.45),","        rgba(20,50,90,0.35)","    );","","    border: 1px solid rgba(180,220,255,0.5);","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.35),",>40
+|3,0,6,0,50,0,1770578768,"* {","    font-family: \"Segoe UI\", \"Inter\", sans-serif;","    font-size: 13px;","    color: #eaf6ff;","}","","/* ===== BAR GLASS ===== */","","window#waybar {","    background: linear-gradient(","        to bottom,","        rgba(120,180,255,0.45),","        rgba(20,50,90,0.35)","    );","","    border: 1px solid rgba(180,220,255,0.5);","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.35),",>40
 |<"        0 0 18px rgba(90,170,255,0.5);","","   /* backdrop-filter: blur(18px);*/","}","","/* ===== MODULE CONTAINERS ===== */","",".modules-left,",".modules-center,",".modules-right {","    padding: 4px 8px;","}","","/* ===== BUTTON STYLE ===== */","","#workspaces button {","    background: rgba(255,255,255,0.08);","","    border-radius: 10px;","","    border: 1px solid rgba(255,255,255,0.15);","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.3),",>41
 |<"        0 0 6px rgba(120,190,255,0.25);","","    margin: 3px;","    padding: 3px 10px;","","    transition: all .15s ease;","}"
-"2	LINE	0
+"7	LINE	0
 	blur=false
-|3,0,2,1,1,0,1770575942,"blur=false"
-"3	CHAR	0
+|3,0,7,1,1,0,1770575942,"blur=false"
+"8	CHAR	0
 	col.active_border = rgba(33ccffee) rgba(00ff99ee) 45deg
 	    col.inactive_border = rgba(595959aa)
 	
 	
-|3,0,3,0,4,0,1770575594,"col.active_border = rgba(33ccffee) rgba(00ff99ee) 45deg","    col.inactive_border = rgba(595959aa)","",""
-"4	CHAR	0
+|3,0,8,0,4,0,1770575594,"col.active_border = rgba(33ccffee) rgba(00ff99ee) 45deg","    col.inactive_border = rgba(595959aa)","",""
+"9	CHAR	0
 	@define-color primary #96d8ff;
 	@define-color background rgba(21, 18, 27, 0.8);
 	
@@ -149,395 +275,343 @@
 	#custom-clipboard,
 	#menu,
 	#submap,
-|3,0,4,0,50,0,1770572958,"@define-color primary #96d8ff;","@define-color background rgba(21, 18, 27, 0.8);","","/* All Modules */","* {","  font-family: \"JetBrainsMono Nerd Font\";","  font-weight: bold;","  font-size: 15px;","  background: rgba(21, 18, 27, 0);","}","window#waybar {","  color: @primary;","}","tooltip {","  background: @background;","  border-radius: 10px;","  border-width: 10px;","  border-style: solid;","  border-color: #11111b;","}",>23
+|3,0,9,0,50,0,1770572958,"@define-color primary #96d8ff;","@define-color background rgba(21, 18, 27, 0.8);","","/* All Modules */","* {","  font-family: \"JetBrainsMono Nerd Font\";","  font-weight: bold;","  font-size: 15px;","  background: rgba(21, 18, 27, 0);","}","window#waybar {","  color: @primary;","}","tooltip {","  background: @background;","  border-radius: 10px;","  border-width: 10px;","  border-style: solid;","  border-color: #11111b;","}",>23
 |<"menu menuitem:hover {","  background-color: rgba(150, 216, 255, 0.1);","  border-color: @primary;","}","","/* Workspaces */","#workspaces button {","  color: #313244;","}","#workspaces button.active {","  color: @primary;","}","#workspaces button.urgent {","  color: #11111b;","  background: #a6e3a1;","  border-radius: 10px;","}","#workspaces button:hover {","  background: #010116;","  color: #cdd6f4;","  border-color: @primary;","  border-radius: 10px;","}","","/* Bar modules */",>10
 |<"#window,","#workspaces,","#custom-clipboard,","#menu,","#submap,"
-"5	LINE	0
-	        "wlr/taskbar",
-|3,0,5,1,1,0,1770572339,"        \"wlr/taskbar\","
-"6	LINE	0
-	        "hyprland/workspaces",
-|3,0,6,1,1,0,1770572335,"        \"hyprland/workspaces\","
-"7	LINE	0
-	        "custom/updates",
-|3,0,7,1,1,0,1770571842,"        \"custom/updates\","
-"8	LINE	0
-	        "clock"
-	        // Unused Modules
-	        // "idle_inhibitor",
-	        // "cpu",
-	        // "memory",
-	    ],
-	    
-	    // Modules configuration
-	    "keyboard-state": {
-	        "numlock": true,
-	        "capslock": false,
-	        "format": "{icon}{name}",
-	        "format-icons": {
-	            "locked": " ",
-	            "unlocked": " "
-	        }
-	    },
-	
-	    "wlr/taskbar": {
-	        "format": "{icon}",
-	        "icon-size": 30,
-	        "icon-theme": "Numix-Circle",
-	        "tooltip-format": "{title}",
-	        "on-click": "activate",
-	        "on-click-middle": "close",
-	        "ignore-list": [
-	        "kitty",
-	        "xwaylandvideobridge"
-	        ],
-	        "app_ids-mapping": {
-	        "firefoxdeveloperedition": "firefox-developer-edition"
-	        },
-	        "rewrite": {
-	            "Firefox Web Browser": "Firefox",
-	            "Foot Server": "Terminal"
-	        }
-	    },
-	
-	    "hyprland/submap": {
-	        "format": "<span style=\"italic\">{}</span>"
-	    },
-	
-	    "tray": {
-	        "icon-size": 21,
-	        "spacing": 5,
-	        "show-passive-items": true
-	    },
-	
-	    "clock": {
-	        "format": "{:%a %d %b %Y | %H:%M}",
-|3,0,8,1,50,0,1770571832,"        \"clock\"","        // Unused Modules","        // \"idle_inhibitor\",","        // \"cpu\",","        // \"memory\",","    ],","    ","    // Modules configuration","    \"keyboard-state\": {","        \"numlock\": true,","        \"capslock\": false,","        \"format\": \"{icon}{name}\",","        \"format-icons\": {","            \"locked\": \" \",","            \"unlocked\": \" \"","        }","    },","",>24
-|<"    \"wlr/taskbar\": {","        \"format\": \"{icon}\",","        \"icon-size\": 30,","        \"icon-theme\": \"Numix-Circle\",","        \"tooltip-format\": \"{title}\",","        \"on-click\": \"activate\",","        \"on-click-middle\": \"close\",","        \"ignore-list\": [","        \"kitty\",","        \"xwaylandvideobridge\"","        ],","        \"app_ids-mapping\": {","        \"firefoxdeveloperedition\": \"firefox-developer-edition\"","        },",>24
-|<"        \"rewrite\": {","            \"Firefox Web Browser\": \"Firefox\",","            \"Foot Server\": \"Terminal\"","        }","    },","","    \"hyprland/submap\": {","        \"format\": \"<span style=\\\"italic\\\">{}</span>\"","    },","","    \"tray\": {","        \"icon-size\": 21,","        \"spacing\": 5,","        \"show-passive-items\": true","    },","","    \"clock\": {","        \"format\": \"{:%a %d %b %Y | %H:%M}\","
-"9	LINE	0
-	    
-|3,0,9,1,1,0,1770571827,"    "
 ""-	CHAR	0
-	w
-|3,1,36,0,1,0,1770580670,"w"
+	l
+|3,1,36,0,1,0,1771586081,"l"
 
 # Журнал общих закладок:
-'0  3  51  ~/dotfiles/.config/kitty/kitty.conf
-|4,48,3,51,1770580677,"~/dotfiles/.config/kitty/kitty.conf"
-'1  3  52  ~/dotfiles/.config/kitty/kitty.conf
-|4,49,3,52,1770580324,"~/dotfiles/.config/kitty/kitty.conf"
-'2  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,50,1,21,1770580157,"~/dotfiles/.config/kitty/kitty.conf"
-'3  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,51,1,21,1770580157,"~/dotfiles/.config/kitty/kitty.conf"
-'4  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,52,1,21,1770580157,"~/dotfiles/.config/kitty/kitty.conf"
-'5  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,53,1,21,1770580157,"~/dotfiles/.config/kitty/kitty.conf"
-'6  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,54,1,21,1770580120,"~/dotfiles/.config/kitty/kitty.conf"
-'7  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,55,1,21,1770580120,"~/dotfiles/.config/kitty/kitty.conf"
-'8  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,56,1,21,1770580120,"~/dotfiles/.config/kitty/kitty.conf"
-'9  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,57,1,21,1770580120,"~/dotfiles/.config/kitty/kitty.conf"
+'0  324  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,48,324,0,1771622390,"~/dotfiles/.config/hypr/hyprland.conf"
+'1  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,49,3,36,1771622182,"~/dotfiles/.config/hypr/hyprpaper.conf"
+'2  5  23  ~/dotfiles/.config/wofi/style.css
+|4,50,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
+'3  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,51,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
+'4  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,52,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+'5  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,53,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+'6  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,54,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+'7  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,55,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+'8  341  0  /usr/share/hypr/hyprland.conf
+|4,56,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+'9  67  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,57,67,0,1771584805,"~/dotfiles/.config/hypr/hyprland.conf"
 
 # Журнал переходов (в начале более новые):
--'  3  51  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,3,51,1770580677,"~/dotfiles/.config/kitty/kitty.conf"
--'  3  52  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,3,52,1770580324,"~/dotfiles/.config/kitty/kitty.conf"
--'  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,1,21,1770580164,"~/dotfiles/.config/kitty/kitty.conf"
--'  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,1,21,1770580164,"~/dotfiles/.config/kitty/kitty.conf"
--'  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,1,21,1770580157,"~/dotfiles/.config/kitty/kitty.conf"
--'  1  21  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,1,21,1770580120,"~/dotfiles/.config/kitty/kitty.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  36  16  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,36,16,1770580030,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  112  25  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,112,25,1770580004,"~/dotfiles/.config/hypr/hyprland.conf"
--'  1  0  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,1,0,1770579997,"~/dotfiles/.config/kitty/kitty.conf"
--'  1  0  ~/dotfiles/.config/kitty/kitty.conf
-|4,39,1,0,1770579997,"~/dotfiles/.config/kitty/kitty.conf"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
--'  25  22  ~/dotfiles/.config/dunst/dunstrc
-|4,39,25,22,1770579243,"~/dotfiles/.config/dunst/dunstrc"
+-'  324  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,324,0,1771622390,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  67  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,67,0,1771622188,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,3,36,1771622182,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,3,36,1771622182,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  5  23  ~/dotfiles/.config/wofi/style.css
+|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
+-'  5  23  ~/dotfiles/.config/wofi/style.css
+|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
+-'  5  23  ~/dotfiles/.config/wofi/style.css
+|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
+-'  5  23  ~/dotfiles/.config/wofi/style.css
+|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
+-'  34  0  ~/dotfiles/.config/wofi/style.css
+|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
+-'  34  0  ~/dotfiles/.config/wofi/style.css
+|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
+-'  34  0  ~/dotfiles/.config/wofi/style.css
+|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
+-'  34  0  ~/dotfiles/.config/wofi/style.css
+|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
+-'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
+|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  341  0  /usr/share/hypr/hyprland.conf
+|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  1  0  /usr/share/hypr/hyprland.conf
+|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
 
 # Журнал локальных закладок (от новых к старым):
 
-> ~/dotfiles/.config/kitty/kitty.conf
-	*	1770580675	0
-	"	3	51
-	^	3	52
-	.	3	51
-	+	1	21
-	+	3	51
-
 > ~/dotfiles/.config/hypr/hyprland.conf
-	*	1770580028	0
-	"	36	16
-	^	36	17
-	.	36	16
-	+	51	94
+	*	1771622386	0
+	"	324	0
+	^	321	53
+	.	321	15
+	+	52	94
 	+	49	38
-	+	61	39
-	+	51	19
-	+	107	16
-	+	124	15
-	+	125	17
-	+	128	23
-	+	127	21
-	+	97	0
-	+	94	45
-	+	95	44
-	+	107	16
-	+	116	17
-	+	117	23
-	+	118	34
-	+	127	22
-	+	128	24
-	+	124	16
-	+	112	25
+	+	63	39
+	+	52	19
+	+	112	16
+	+	129	15
+	+	130	17
+	+	133	23
+	+	132	21
+	+	102	0
+	+	99	45
+	+	100	44
+	+	112	16
+	+	121	17
+	+	122	23
+	+	123	34
+	+	132	22
+	+	133	24
+	+	129	16
+	+	117	25
 	+	36	16
+	+	51	0
+	+	50	49
+	+	94	15
+	+	67	0
+	+	66	27
+	+	318	47
+	+	316	11
+	+	53	17
+	+	321	15
 
-> ~/dotfiles/.config/dunst/dunstrc
-	*	1770579238	0
-	"	25	22
-	^	25	23
-	.	25	22
-	+	25	22
+> ~/dotfiles/.config/hypr/hyprpaper.conf
+	*	1771622179	0
+	"	3	36
+	^	3	37
+	.	3	36
+	+	5	0
+	+	11	0
+	+	5	1
+	+	8	21
+	+	2	18
+	+	9	36
+	+	3	36
 
 > ~/dotfiles/.config/wofi/style.css
-	*	1770578888	0
-	"	34	0
+	*	1771621197	0
+	"	5	23
 	^	34	1
 	.	34	0
 	+	34	0
 
-> ~/dotfiles/.config/waybar/style.css
-	*	1770578790	0
-	"	78	0
-	^	78	1
-	.	78	0
-	+	161	0
-	+	1	0
-	+	1	34
-	+	1	0
-	+	79	0
-	+	78	0
+> /usr/share/hypr/hyprland.conf
+	*	1771585078	0
+	"	341	0
+
+> ~/dotfiles/installs.sh
+	*	1771412183	0
+	"	1	70
+	^	1	71
+	.	1	70
+	+	1	44
+	+	2	19
+	+	1	31
+	+	2	0
+	+	4	0
+	+	2	0
+	+	1	89
+	+	6	62
+	+	1	70
 
 > ~/dotfiles/.config/waybar/config.jsonc
-	*	1770578749	0
-	"	73	26
-	^	12	22
-	.	12	21
+	*	1771410609	0
+	"	44	15
+	^	45	22
+	.	44	15
 	+	9	0
 	+	18	17
 	+	10	20
-	+	150	0
-	+	150	16
+	+	157	0
+	+	157	16
 	+	9	22
-	+	150	3
-	+	150	0
-	+	178	0
+	+	157	3
+	+	157	0
+	+	185	0
 	+	10	0
 	+	9	25
-	+	22	0
-	+	18	0
-	+	150	0
-	+	150	5
-	+	150	26
-	+	177	5
-	+	150	5
-	+	150	0
 	+	23	0
-	+	151	0
-	+	150	4
-	+	150	0
+	+	18	0
+	+	157	0
+	+	157	5
+	+	157	26
+	+	184	5
+	+	157	5
+	+	157	0
 	+	24	0
+	+	158	0
+	+	157	4
+	+	157	0
+	+	25	0
 	+	16	0
 	+	12	23
 	+	15	0
@@ -549,6 +623,79 @@
 	+	12	21
 	+	15	4
 	+	12	21
+	+	79	26
+	+	80	30
+	+	99	34
+	+	102	39
+	+	7	9
+	+	99	34
+	+	102	39
+	+	20	9
+	+	24	9
+	+	28	8
+	+	29	8
+	+	28	8
+	+	29	8
+	+	25	15
+	+	29	16
+	+	28	9
+	+	29	9
+	+	25	15
+	+	159	28
+	+	21	9
+	+	22	20
+	+	43	26
+	+	46	5
+	+	44	25
+	+	45	22
+	+	44	25
+	+	45	22
+	+	44	15
+
+> /usr/lib/sddm/sddm.conf.d/default.conf
+	*	1771089706	0
+	"	40	7
+	^	40	8
+
+> ~/dotfiles/.config/waybar/style.css
+	*	1770765800	0
+	"	17	16
+	^	17	17
+	.	17	16
+	+	221	0
+	+	1	0
+	+	1	34
+	+	1	0
+	+	139	0
+	+	1	0
+	+	139	0
+	+	1	0
+	+	139	0
+	+	138	0
+	+	134	61
+	+	135	0
+	+	119	18
+	+	133	0
+	+	25	27
+	+	17	16
+
+> ~/dotfiles/.config/kitty/kitty.conf
+	*	1770580891	0
+	"	2	0
+	^	4	21
+	.	5	19
+	+	1	21
+	+	3	51
+	+	5	18
+	+	4	20
+	+	5	19
+
+> ~/dotfiles/.config/dunst/dunstrc
+	*	1770579238	0
+	"	25	22
+	^	25	23
+	.	25	22
+	+	25	22
 
 > ~/dotfiles/.config/alacritty/alacritty.toml
 	*	1770576143	0
@@ -562,12 +709,3 @@
 	+	4	0
 	+	2	10
 	+	3	16
-
-> ~/dotfiles/installs.sh
-	*	1770569658	0
-	"	1	31
-	^	3	20
-	.	1	31
-	+	1	44
-	+	3	19
-	+	1	31

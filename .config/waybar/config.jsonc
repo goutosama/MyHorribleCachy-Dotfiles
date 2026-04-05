@@ -1,10 +1,10 @@
 // -*- mode: jsonc -*-
 {
-    "layer": "top", // Waybar at top layer
+    "layer": "bottom", // Waybar at top layer
     "spacing": 10, // Gaps between modules
     "modules-left": [
         "custom/power",
-        "custom/menu",
+        //"custom/menu",
         "tray",
         "hyprland/submap"
     ],
@@ -17,15 +17,16 @@
     "modules-right": [
         "pulseaudio",
         // "custom/brightness",
-        "network",
-        "power-profiles-daemon",
+        //"network",
+        //"power-profiles-daemon",
+	"hyprland/language",
         "keyboard-state",
-        "bluetooth",
+        //"bluetooth",
         "clock"
         // Unused Modules
         // "idle_inhibitor",
-        // "cpu",
-        // "memory",
+        //"cpu",
+        //"memory"
     ],
     
     // Modules configuration
@@ -37,6 +38,11 @@
             "locked": " ",
             "unlocked": " "
         }
+    },
+
+    "hyprland/language": {
+	    "format-en": "EN",
+	    "format-ru": "RU"
     },
 
     "wlr/taskbar": {
@@ -70,10 +76,12 @@
     },
 
     "clock": {
-	"timezone": "Europe/Jersey",
         "format": "{:%a %d %b | %H:%M}",
         "tooltip-format": "<big><tt><small>{calendar}</small></tt></big>",
-        "on-click": "~/.config/hypr/scripts/float_calendar.sh"
+        "calendar": {
+            "mode": "month"
+        }
+        
     },
 
     "power-profiles-daemon": {
@@ -90,10 +98,10 @@
 
     "network": {
         "format-wifi": "{signalStrength}% ",
-        "format-ethernet": "Online ",
+        "format-ethernet": "Online  ",
         "tooltip-format": "{ifname} via {gwaddr} ",
         "format-linked": "{ifname} (No IP) ",
-        "format-disconnected": "Offline ⚠",
+        "format-disconnected": "Offline  ⚠",
         "format-alt": "{ifname}: {ipaddr}/{cidr}",
         "on-click-right": "nm-connection-editor"
     },
@@ -150,15 +158,13 @@
 
     "custom/power": {
     "format": " ⏻ ",
-    "on-click": "wlogout --protocol layer-shell",
     "menu": "on-click-right",
     "menu-file": "$HOME/.config/waybar/power_menu.xml", // Menu file in resources folder
     "menu-actions": {
-        "shutdown": "shutdown",
-        "reboot": "reboot",
-        "suspend": "systemctl suspend",
-        "hibernate": "systemctl hibernate",
-        "logout": "hyprctl dispatch exit"
+        "shutdown": "hyprshutdown -t 'Shutting down...' -p 'systemctl shutdown'",
+        "reboot": "hyprshutdown -t 'Restarting...' -p 'systemctl reboot'",
+        "suspend": "systemctl sleep",
+        "logout": "hyprshutdown -t 'Logging out'"
         }
     },
 
