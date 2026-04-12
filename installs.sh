@@ -1,4 +1,4 @@
-sudo pacman -S hyprpolkitagent waybar otf-font-awesome hyprpaper swaync stow distrobox podman htop 
+sudo pacman -S hyprpolkitagent quickshell qt6-5compat otf-font-awesome hyprpaper swaync stow distrobox podman htop 
 
 yay -S hyprqt6engine nwg-look hyprshutdown
 
