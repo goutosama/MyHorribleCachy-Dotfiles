@@ -20,16 +20,16 @@
 $
 
 # Журнал командной строки (от новых к старым):
+:q!
+|2,0,1776012244,,"q!"
+:q
+|2,0,1776012240,,"q"
 :wq
 |2,0,1775416178,,"wq"
 :w
 |2,0,1775415944,,"w"
-:q!
-|2,0,1775414010,,"q!"
 :qa
 |2,0,1774609779,,"qa"
-:q
-|2,0,1774609775,,"q"
 :!killall -SIGUSR2 waybar
 |2,0,1774598533,,"!killall -SIGUSR2 waybar"
 :'<,'>s/\~/=
@@ -95,36 +95,46 @@ $
 	
 |3,0,9,1,1,0,1775390372,""
 ""-	CHAR	0
-	2
-|3,1,36,0,1,0,1775415928,"2"
+	expose
+|3,1,36,0,1,0,1776012235,"expose"
 
 # Журнал общих закладок:
-'0  199  0  ~/dotfiles/.config/hypr/hyprland.conf
-|4,48,199,0,1775416178,"~/dotfiles/.config/hypr/hyprland.conf"
-'1  52  29  ~/dotfiles/.config/hypr/hyprland.conf
-|4,49,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
+'0  14  8  /etc/sddm.conf
+|4,48,14,8,1776012244,"/etc/sddm.conf"
+'1  199  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,49,199,0,1775416178,"~/dotfiles/.config/hypr/hyprland.conf"
 '2  52  29  ~/dotfiles/.config/hypr/hyprland.conf
 |4,50,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
-'3  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
-|4,51,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
-'4  15  0  ~/dotfiles/.config/quickshell/shell.qml
-|4,52,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
-'5  1  0  ~/dotfiles/.config/quickshell/shell.qml
-|4,53,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+'3  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,51,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
+'4  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,52,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+'5  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,53,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
 '6  1  0  ~/dotfiles/.config/quickshell/shell.qml
 |4,54,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
-'7  51  4  ~/dotfiles/.config/quickshell/shell.qml
-|4,55,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+'7  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,55,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
 '8  51  4  ~/dotfiles/.config/quickshell/shell.qml
 |4,56,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
 '9  51  4  ~/dotfiles/.config/quickshell/shell.qml
 |4,57,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
 
 # Журнал переходов (в начале более новые):
+-'  14  8  /etc/sddm.conf
+|4,39,14,8,1776012244,"/etc/sddm.conf"
+-'  1  0  /etc/sddm.conf
+|4,39,1,0,1776012230,"/etc/sddm.conf"
+-'  199  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,199,0,1775416178,"~/dotfiles/.config/hypr/hyprland.conf"
 -'  199  0  ~/dotfiles/.config/hypr/hyprland.conf
 |4,39,199,0,1775416178,"~/dotfiles/.config/hypr/hyprland.conf"
 -'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
 |4,39,52,29,1775415679,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,52,29,1775415679,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
 -'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
 |4,39,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
 -'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
@@ -135,6 +145,22 @@ $
 |4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
 -'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
 |4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
 -'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
 |4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
 -'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
@@ -159,6 +185,22 @@ $
 |4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
 -'  15  0  ~/dotfiles/.config/quickshell/shell.qml
 |4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
 -'  1  0  ~/dotfiles/.config/quickshell/shell.qml
 |4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
 -'  1  0  ~/dotfiles/.config/quickshell/shell.qml
@@ -175,6 +217,38 @@ $
 |4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
 -'  1  0  ~/dotfiles/.config/quickshell/shell.qml
 |4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
 -'  1  0  ~/dotfiles/.config/quickshell/shell.qml
 |4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
 -'  1  0  ~/dotfiles/.config/quickshell/shell.qml
@@ -239,90 +313,22 @@ $
 |4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
 -'  51  4  ~/dotfiles/.config/quickshell/shell.qml
 |4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775413363,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  20  13  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,20,13,1775392328,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
--'  15  11  ~/dotfiles/.config/quickshell/shell.qml
-|4,39,15,11,1775392277,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
 
 # Журнал локальных закладок (от новых к старым):
+
+> /etc/sddm.conf
+	*	1776012242	0
+	"	14	8
+	.	14	8
+	+	14	8
 
 > ~/dotfiles/.config/hypr/hyprland.conf
 	*	1775416173	0
