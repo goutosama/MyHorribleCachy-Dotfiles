@@ -4,6 +4,9 @@ MenuBar=Disabled
 Version=202
 ViewPropsTimestamp=2026,2,7,20,5,19.119
 
+[IconsMode]
+PreviewSize=128
+
 [KFileDialog Settings]
 Places Icons Auto-resize=false
 Places Icons Static Size=22
@@ -12,4 +15,4 @@ Places Icons Static Size=22
 MenuBar=Disabled
 
 [UiSettings]
-ColorScheme=BreezeDark
+ColorScheme=KvantumAlt

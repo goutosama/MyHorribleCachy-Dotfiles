@@ -5,7 +5,7 @@
 # homedir-relative path, or XDG_xxx_DIR="/yyy", where /yyy is an
 # absolute path. No other format is supported.
 # 
-XDG_DESKTOP_DIR="$HOME/Рабочий стол"
+XDG_DESKTOP_DIR="$HOME/"
 XDG_DOWNLOAD_DIR="$HOME/Загрузки"
 XDG_TEMPLATES_DIR="$HOME/Шаблоны"
 XDG_PUBLICSHARE_DIR="$HOME/Общедоступные"
@@ -13,3 +13,4 @@ XDG_DOCUMENTS_DIR="$HOME/Документы"
 XDG_MUSIC_DIR="$HOME/Музыка"
 XDG_PICTURES_DIR="$HOME/Изображения"
 XDG_VIDEOS_DIR="$HOME/Видео"
+XDG_PROJECTS_DIR="$HOME/Проекты"

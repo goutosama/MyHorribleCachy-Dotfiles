@@ -10,23 +10,52 @@
 
 # hlsearch on (H) or off (h):
 ~h
+# Поисковый шаблон, использованный в предыдущий раз:
+~MSle0~/\~
+
+# Поисковый шаблон замены, использованный в предыдущий раз:
+~MSle0&\~
+
+# Строка замены, использованная в предыдущий раз:
+$
+
 # Журнал командной строки (от новых к старым):
-:wq
-|2,0,1771622390,,"wq"
+:q!
+|2,0,1776012244,,"q!"
 :q
-|2,0,1771585080,,"q"
+|2,0,1776012240,,"q"
+:wq
+|2,0,1775416178,,"wq"
 :w
-|2,0,1771411856,,"w"
+|2,0,1775415944,,"w"
 :qa
-|2,0,1771089709,,"qa"
+|2,0,1774609779,,"qa"
+:!killall -SIGUSR2 waybar
+|2,0,1774598533,,"!killall -SIGUSR2 waybar"
+:'<,'>s/\~/=
+|2,0,1774459909,,"'<,'>s/\\~/="
+:'<,'>s/~/=
+|2,0,1774459855,,"'<,'>s/~/="
+:'<,'>s/'~'/=
+|2,0,1774459835,,"'<,'>s/'~'/="
+:'<,'>/	s/~/=
+|2,0,1774459811,,"'<,'>/	s/~/="
+:q~
+|2,0,1774459701,,"q~"
+:Q!
+|2,0,1772127924,,"Q!"
 :Wq
 |2,0,1770576143,,"Wq"
-:q!
-|2,0,1770572998,,"q!"
 :!cat $XDG_HOME
 |2,0,1770568609,,"!cat $XDG_HOME"
 
 # Журнал поисковой строки (от новых к старым):
+? \~
+|2,1,1774459909,,"\\~"
+? ~
+|2,1,1774459855,,"~"
+? '~'
+|2,1,1774459835,,"'~'"
 
 # Журнал вычислений (от новых к старым):
 
@@ -35,514 +64,599 @@
 # Журнал команд диагностики (от новых к старым):
 
 # Регистры:
-"1	CHAR	0
+"0	CHAR	0
+	/
+|3,0,0,0,1,0,1774549203,"/"
+"1	LINE	0
+	    text: "hello world"
+|3,0,1,1,1,0,1775392115,"    text: \"hello world\""
+"2	LINE	0
+	# exec-once = waybar & hyprpaper & firefox
+|3,0,2,1,1,0,1775391430,"# exec-once = waybar & hyprpaper & firefox"
+"3	LINE	0
 	
-	#battery.warning {
-	    background: linear-gradient(to bottom,#ffe480cc,#ffb200cc);
-	}
-	
-	#battery.critical {
-	    background: linear-gradient(to bottom,#ff8a8acc,#cc2020cc);
-	}
-	
-	
-|3,0,1,0,10,0,1770765687,"","#battery.warning {","    background: linear-gradient(to bottom,#ffe480cc,#ffb200cc);","}","","#battery.critical {","    background: linear-gradient(to bottom,#ff8a8acc,#cc2020cc);","}","",""
-"2	CHAR	0
-	* {
-	    border: none;
-	    border-radius: 0;
-	    font-family: "Segoe UI", "Inter", sans-serif;
-	    font-size: 13px;
-	    min-height: 0;
-	}
-	
-	/* ====== MAIN BAR ====== */
-	
-	window#waybar {
-	    background: linear-gradient(
-	        to bottom,
-	        rgba(200, 230, 255, 0.45),
-	        rgba(90, 140, 200, 0.35)
-	    );
-	
-	    border: 1px solid rgba(255,255,255,0.35);
-	
-	    box-shadow:
-	        inset 0 1px 0 rgba(255,255,255,0.7),
-	        inset 0 -1px 0 rgba(0,0,0,0.35),
-	        0 8px 25px rgba(0,0,0,0.45);
-	
-	    margin: 6px;
-	    border-radius: 14px;
-	
-	    backdrop-filter: blur(18px);
-	}
-	
-	/* ===== MODULE CONTAINERS ===== */
-	
-	#workspaces button,
-	#clock,
-	#cpu,
-	#memory,
-	#network,
-	#pulseaudio,
-	#battery,
-	#tray {
-	    background: linear-gradient(
-	        to bottom,
-	        rgba(255,255,255,0.35),
-	        rgba(140,180,240,0.25)
-	    );
-	
-	    border-radius: 10px;
-	
-	    margin: 4px 3px;
-	    padding: 4px 10px;
-|3,0,2,0,50,0,1770765491,"* {","    border: none;","    border-radius: 0;","    font-family: \"Segoe UI\", \"Inter\", sans-serif;","    font-size: 13px;","    min-height: 0;","}","","/* ====== MAIN BAR ====== */","","window#waybar {","    background: linear-gradient(","        to bottom,","        rgba(200, 230, 255, 0.45),","        rgba(90, 140, 200, 0.35)","    );","","    border: 1px solid rgba(255,255,255,0.35);","","    box-shadow:",>46
-|<"        inset 0 1px 0 rgba(255,255,255,0.7),","        inset 0 -1px 0 rgba(0,0,0,0.35),","        0 8px 25px rgba(0,0,0,0.45);","","    margin: 6px;","    border-radius: 14px;","","    backdrop-filter: blur(18px);","}","","/* ===== MODULE CONTAINERS ===== */","","#workspaces button,","#clock,","#cpu,","#memory,","#network,","#pulseaudio,","#battery,","#tray {","    background: linear-gradient(","        to bottom,","        rgba(255,255,255,0.35),","        rgba(140,180,240,0.25)",>8
-|<"    );","","    border-radius: 10px;","","    margin: 4px 3px;","    padding: 4px 10px;"
-"3	CHAR	0
-	* {
-	    font-family: "Segoe UI", "Inter", sans-serif;
-	    font-size: 13px;
-	    color: #eaf6ff;
-	}
-	
-	/* ===== BAR ===== */
-	
-	window#waybar {
-	    background-color: rgba(40,90,140,0.45);
-	
-	    border: 1px solid rgba(180,220,255,0.55);
-	    border-radius: 14px;
-	
-	    box-shadow:
-	        inset 0 1px rgba(255,255,255,0.35),
-	        0 0 18px rgba(90,160,255,0.55);
-	}
-	
-	/* ===== MODULE BLOCKS ===== */
-	
-	#clock,
-	#battery,
-	#network,
-	#pulseaudio,
-	#tray,
-	#cpu,
-	#memory {
-	    background-color: rgba(255,255,255,0.10);
-	
-	    border-radius: 12px;
-	
-	    padding: 4px 12px;
-	    margin: 3px;
-	
-	    border: 1px solid rgba(255,255,255,0.20);
-	
-	    box-shadow:
-	        inset 0 1px rgba(255,255,255,0.25),
-	        0 0 10px rgba(120,190,255,0.45);
-	}
-	
-	/* ===== WORKSPACES ===== */
-	
-	#workspaces button {
-	    background-color: rgba(255,255,255,0.08);
-	
-	    border-radius: 10px;
-	    padding: 3px 10px;
-	    margin: 3px;
-|3,0,3,0,50,0,1770765347,"* {","    font-family: \"Segoe UI\", \"Inter\", sans-serif;","    font-size: 13px;","    color: #eaf6ff;","}","","/* ===== BAR ===== */","","window#waybar {","    background-color: rgba(40,90,140,0.45);","","    border: 1px solid rgba(180,220,255,0.55);","    border-radius: 14px;","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.35),","        0 0 18px rgba(90,160,255,0.55);","}","","/* ===== MODULE BLOCKS ===== */","",>9
-|<"#clock,","#battery,","#network,","#pulseaudio,","#tray,","#cpu,","#memory {","    background-color: rgba(255,255,255,0.10);","","    border-radius: 12px;","","    padding: 4px 12px;","    margin: 3px;","","    border: 1px solid rgba(255,255,255,0.20);","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.25),","        0 0 10px rgba(120,190,255,0.45);","}","","/* ===== WORKSPACES ===== */","","#workspaces button {","    background-color: rgba(255,255,255,0.08);","",>26
-|<"    border-radius: 10px;","    padding: 3px 10px;","    margin: 3px;"
+|3,0,3,1,1,0,1775390380,""
 "4	LINE	0
-	exec-once = hyprpolkitagent
-|3,0,4,1,1,0,1770764167,"exec-once = hyprpolkitagent"
+	  source "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh"
+|3,0,4,1,1,0,1775390376,"  source \"${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh\""
 "5	LINE	0
-	
-|3,0,5,1,1,0,1770581411,""
-"6	CHAR	0
-	* {
-	    font-family: "Segoe UI", "Inter", sans-serif;
-	    font-size: 13px;
-	    color: #eaf6ff;
-	}
-	
-	/* ===== BAR GLASS ===== */
-	
-	window#waybar {
-	    background: linear-gradient(
-	        to bottom,
-	        rgba(120,180,255,0.45),
-	        rgba(20,50,90,0.35)
-	    );
-	
-	    border: 1px solid rgba(180,220,255,0.5);
-	
-	    box-shadow:
-	        inset 0 1px rgba(255,255,255,0.35),
-	        0 0 18px rgba(90,170,255,0.5);
-	
-	   /* backdrop-filter: blur(18px);*/
-	}
-	
-	/* ===== MODULE CONTAINERS ===== */
-	
-	.modules-left,
-	.modules-center,
-	.modules-right {
-	    padding: 4px 8px;
-	}
-	
-	/* ===== BUTTON STYLE ===== */
-	
-	#workspaces button {
-	    background: rgba(255,255,255,0.08);
-	
-	    border-radius: 10px;
-	
-	    border: 1px solid rgba(255,255,255,0.15);
-	
-	    box-shadow:
-	        inset 0 1px rgba(255,255,255,0.3),
-	        0 0 6px rgba(120,190,255,0.25);
-	
-	    margin: 3px;
-	    padding: 3px 10px;
-	
-	    transition: all .15s ease;
-	}
-|3,0,6,0,50,0,1770578768,"* {","    font-family: \"Segoe UI\", \"Inter\", sans-serif;","    font-size: 13px;","    color: #eaf6ff;","}","","/* ===== BAR GLASS ===== */","","window#waybar {","    background: linear-gradient(","        to bottom,","        rgba(120,180,255,0.45),","        rgba(20,50,90,0.35)","    );","","    border: 1px solid rgba(180,220,255,0.5);","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.35),",>40
-|<"        0 0 18px rgba(90,170,255,0.5);","","   /* backdrop-filter: blur(18px);*/","}","","/* ===== MODULE CONTAINERS ===== */","",".modules-left,",".modules-center,",".modules-right {","    padding: 4px 8px;","}","","/* ===== BUTTON STYLE ===== */","","#workspaces button {","    background: rgba(255,255,255,0.08);","","    border-radius: 10px;","","    border: 1px solid rgba(255,255,255,0.15);","","    box-shadow:","        inset 0 1px rgba(255,255,255,0.3),",>41
-|<"        0 0 6px rgba(120,190,255,0.25);","","    margin: 3px;","    padding: 3px 10px;","","    transition: all .15s ease;","}"
+	if [[ -r "${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh" ]]; then
+|3,0,5,1,1,0,1775390375,"if [[ -r \"${XDG_CACHE_HOME:-$HOME/.cache}/p10k-instant-prompt-${(%):-%n}.zsh\" ]]; then"
+"6	LINE	0
+	# confirmations, etc.) must go above this block; everything else may go below.
+|3,0,6,1,1,0,1775390375,"# confirmations, etc.) must go above this block; everything else may go below."
 "7	LINE	0
-	blur=false
-|3,0,7,1,1,0,1770575942,"blur=false"
-"8	CHAR	0
-	col.active_border = rgba(33ccffee) rgba(00ff99ee) 45deg
-	    col.inactive_border = rgba(595959aa)
+	# Initialization code that may require console input (password prompts, [y/n]
+|3,0,7,1,1,0,1775390374,"# Initialization code that may require console input (password prompts, [y/n]"
+"8	LINE	0
+	# Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc.
+|3,0,8,1,1,0,1775390374,"# Enable Powerlevel10k instant prompt. Should stay close to the top of ~/.zshrc."
+"9	LINE	0
 	
-	
-|3,0,8,0,4,0,1770575594,"col.active_border = rgba(33ccffee) rgba(00ff99ee) 45deg","    col.inactive_border = rgba(595959aa)","",""
-"9	CHAR	0
-	@define-color primary #96d8ff;
-	@define-color background rgba(21, 18, 27, 0.8);
-	
-	/* All Modules */
-	* {
-	  font-family: "JetBrainsMono Nerd Font";
-	  font-weight: bold;
-	  font-size: 15px;
-	  background: rgba(21, 18, 27, 0);
-	}
-	window#waybar {
-	  color: @primary;
-	}
-	tooltip {
-	  background: @background;
-	  border-radius: 10px;
-	  border-width: 10px;
-	  border-style: solid;
-	  border-color: #11111b;
-	}
-	menu menuitem:hover {
-	  background-color: rgba(150, 216, 255, 0.1);
-	  border-color: @primary;
-	}
-	
-	/* Workspaces */
-	#workspaces button {
-	  color: #313244;
-	}
-	#workspaces button.active {
-	  color: @primary;
-	}
-	#workspaces button.urgent {
-	  color: #11111b;
-	  background: #a6e3a1;
-	  border-radius: 10px;
-	}
-	#workspaces button:hover {
-	  background: #010116;
-	  color: #cdd6f4;
-	  border-color: @primary;
-	  border-radius: 10px;
-	}
-	
-	/* Bar modules */
-	#window,
-	#workspaces,
-	#custom-clipboard,
-	#menu,
-	#submap,
-|3,0,9,0,50,0,1770572958,"@define-color primary #96d8ff;","@define-color background rgba(21, 18, 27, 0.8);","","/* All Modules */","* {","  font-family: \"JetBrainsMono Nerd Font\";","  font-weight: bold;","  font-size: 15px;","  background: rgba(21, 18, 27, 0);","}","window#waybar {","  color: @primary;","}","tooltip {","  background: @background;","  border-radius: 10px;","  border-width: 10px;","  border-style: solid;","  border-color: #11111b;","}",>23
-|<"menu menuitem:hover {","  background-color: rgba(150, 216, 255, 0.1);","  border-color: @primary;","}","","/* Workspaces */","#workspaces button {","  color: #313244;","}","#workspaces button.active {","  color: @primary;","}","#workspaces button.urgent {","  color: #11111b;","  background: #a6e3a1;","  border-radius: 10px;","}","#workspaces button:hover {","  background: #010116;","  color: #cdd6f4;","  border-color: @primary;","  border-radius: 10px;","}","","/* Bar modules */",>10
-|<"#window,","#workspaces,","#custom-clipboard,","#menu,","#submap,"
+|3,0,9,1,1,0,1775390372,""
 ""-	CHAR	0
-	l
-|3,1,36,0,1,0,1771586081,"l"
+	expose
+|3,1,36,0,1,0,1776012235,"expose"
 
 # Журнал общих закладок:
-'0  324  0  ~/dotfiles/.config/hypr/hyprland.conf
-|4,48,324,0,1771622390,"~/dotfiles/.config/hypr/hyprland.conf"
-'1  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,49,3,36,1771622182,"~/dotfiles/.config/hypr/hyprpaper.conf"
-'2  5  23  ~/dotfiles/.config/wofi/style.css
-|4,50,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
-'3  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,51,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
-'4  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,52,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
-'5  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,53,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
-'6  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,54,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
-'7  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,55,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
-'8  341  0  /usr/share/hypr/hyprland.conf
-|4,56,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
-'9  67  0  ~/dotfiles/.config/hypr/hyprland.conf
-|4,57,67,0,1771584805,"~/dotfiles/.config/hypr/hyprland.conf"
+'0  14  8  /etc/sddm.conf
+|4,48,14,8,1776012244,"/etc/sddm.conf"
+'1  199  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,49,199,0,1775416178,"~/dotfiles/.config/hypr/hyprland.conf"
+'2  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,50,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
+'3  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,51,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
+'4  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,52,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+'5  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,53,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+'6  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,54,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+'7  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,55,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+'8  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,56,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+'9  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,57,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
 
 # Журнал переходов (в начале более новые):
--'  324  0  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,324,0,1771622390,"~/dotfiles/.config/hypr/hyprland.conf"
--'  67  0  ~/dotfiles/.config/hypr/hyprland.conf
-|4,39,67,0,1771622188,"~/dotfiles/.config/hypr/hyprland.conf"
--'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,3,36,1771622182,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,3,36,1771622182,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  5  23  ~/dotfiles/.config/wofi/style.css
-|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
--'  5  23  ~/dotfiles/.config/wofi/style.css
-|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
--'  5  23  ~/dotfiles/.config/wofi/style.css
-|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
--'  5  23  ~/dotfiles/.config/wofi/style.css
-|4,39,5,23,1771621379,"~/dotfiles/.config/wofi/style.css"
--'  34  0  ~/dotfiles/.config/wofi/style.css
-|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
--'  34  0  ~/dotfiles/.config/wofi/style.css
-|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
--'  34  0  ~/dotfiles/.config/wofi/style.css
-|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
--'  34  0  ~/dotfiles/.config/wofi/style.css
-|4,39,34,0,1771621183,"~/dotfiles/.config/wofi/style.css"
--'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  3  36  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,3,36,1771586097,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585929,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  7  10  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,7,10,1771585885,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  1  0  ~/dotfiles/.config/hypr/hyprpaper.conf
-|4,39,1,0,1771585126,"~/dotfiles/.config/hypr/hyprpaper.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  341  0  /usr/share/hypr/hyprland.conf
-|4,39,341,0,1771585080,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
--'  1  0  /usr/share/hypr/hyprland.conf
-|4,39,1,0,1771584866,"/usr/share/hypr/hyprland.conf"
+-'  14  8  /etc/sddm.conf
+|4,39,14,8,1776012244,"/etc/sddm.conf"
+-'  1  0  /etc/sddm.conf
+|4,39,1,0,1776012230,"/etc/sddm.conf"
+-'  199  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,199,0,1775416178,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  199  0  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,199,0,1775416178,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,52,29,1775415679,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,52,29,1775415679,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  52  29  ~/dotfiles/.config/hypr/hyprland.conf
+|4,39,52,29,1775415673,"~/dotfiles/.config/hypr/hyprland.conf"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  48  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,48,0,1775414317,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/config/Config.qml
+|4,39,1,0,1775414290,"~/dotfiles/.config/quickshell/config/Config.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  15  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,15,0,1775414074,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414022,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  1  0  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,1,0,1775414010,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
+-'  51  4  ~/dotfiles/.config/quickshell/shell.qml
+|4,39,51,4,1775413452,"~/dotfiles/.config/quickshell/shell.qml"
 
 # Журнал локальных закладок (от новых к старым):
 
+> /etc/sddm.conf
+	*	1776012242	0
+	"	14	8
+	.	14	8
+	+	14	8
+
 > ~/dotfiles/.config/hypr/hyprland.conf
-	*	1771622386	0
-	"	324	0
-	^	321	53
-	.	321	15
-	+	52	94
+	*	1775416173	0
+	"	199	0
+	^	126	33
+	.	126	32
+	+	51	94
 	+	49	38
-	+	63	39
-	+	52	19
-	+	112	16
-	+	129	15
-	+	130	17
-	+	133	23
-	+	132	21
-	+	102	0
-	+	99	45
-	+	100	44
-	+	112	16
-	+	121	17
-	+	122	23
-	+	123	34
-	+	132	22
-	+	133	24
-	+	129	16
-	+	117	25
+	+	65	39
+	+	51	19
+	+	114	16
+	+	131	15
+	+	132	17
+	+	135	23
+	+	134	21
+	+	104	0
+	+	101	45
+	+	102	44
+	+	114	16
+	+	123	17
+	+	124	23
+	+	125	34
+	+	134	22
+	+	135	24
+	+	131	16
+	+	119	25
 	+	36	16
 	+	51	0
 	+	50	49
-	+	94	15
-	+	67	0
-	+	66	27
-	+	318	47
-	+	316	11
+	+	96	15
+	+	69	0
+	+	68	27
+	+	327	47
+	+	325	11
 	+	53	17
-	+	321	15
+	+	330	15
+	+	119	26
+	+	55	70
+	+	175	0
+	+	176	0
+	+	177	0
+	+	178	0
+	+	179	0
+	+	180	0
+	+	181	0
+	+	182	0
+	+	183	0
+	+	184	0
+	+	185	0
+	+	186	0
+	+	187	0
+	+	188	0
+	+	189	0
+	+	190	0
+	+	191	0
+	+	192	0
+	+	193	0
+	+	195	12
+	+	198	0
+	+	197	32
+	+	199	15
+	+	51	0
+	+	52	29
+	+	124	16
+	+	126	28
+	+	124	17
+	+	102	42
+	+	126	32
+
+> ~/dotfiles/.config/quickshell/config/Config.qml
+	*	1775414311	0
+	"	48	0
+
+> ~/dotfiles/.config/quickshell/shell.qml
+	*	1775414072	0
+	"	15	0
+	^	15	0
+	.	15	0
+	+	53	0
+	+	5	11
+	+	14	6
+	+	14	8
+	+	15	3
+	+	36	0
+	+	34	6
+	+	35	4
+	+	3	19
+	+	51	4
+	+	52	4
+	+	36	2
+	+	15	12
+	+	19	13
+	+	20	13
+	+	15	0
+
+> ~/dotfiles/installs.sh
+	*	1775391311	0
+	"	1	53
+	^	1	53
+	.	1	53
+	+	1	44
+	+	2	19
+	+	1	31
+	+	2	0
+	+	4	0
+	+	2	0
+	+	1	89
+	+	6	62
+	+	1	70
+	+	3	28
+	+	1	53
+
+> ~/dotfiles/.zshrc
+	*	1775390380	0
+	"	1	0
+	.	2	0
+	+	2	0
+	+	1	0
+	+	2	0
+
+> ~/.config/wireplumber/bluetooth.lua.d/51-bt-limit-codecs.lua
+	*	1774609781	0
+	"	1	81
+	^	1	82
+	.	1	81
+	+	1	81
+
+> ~/Desktop/PortableApps/turing-smart-screen-python-3.9.7/tools/startup.sh
+	*	1774601896	0
+	"	5	8
+	^	5	9
+	.	5	8
+	+	11	44
+	+	5	8
+
+> ~/dotfiles/.config/waybar/config.jsonc
+	*	1774599761	0
+	"	7	9
+	^	7	10
+	.	7	9
+	+	9	0
+	+	18	17
+	+	10	20
+	+	156	0
+	+	156	16
+	+	9	22
+	+	156	3
+	+	156	0
+	+	183	0
+	+	10	0
+	+	9	25
+	+	23	0
+	+	18	0
+	+	156	0
+	+	156	5
+	+	156	26
+	+	182	5
+	+	156	5
+	+	156	0
+	+	24	0
+	+	157	0
+	+	156	4
+	+	156	0
+	+	25	0
+	+	16	0
+	+	12	23
+	+	15	0
+	+	13	27
+	+	14	12
+	+	15	5
+	+	9	0
+	+	18	0
+	+	12	21
+	+	15	4
+	+	12	21
+	+	79	26
+	+	79	30
+	+	98	34
+	+	101	39
+	+	7	9
+	+	98	34
+	+	101	39
+	+	20	9
+	+	24	9
+	+	28	8
+	+	29	8
+	+	28	8
+	+	29	8
+	+	25	15
+	+	29	16
+	+	28	9
+	+	29	9
+	+	25	15
+	+	158	28
+	+	21	9
+	+	22	20
+	+	43	26
+	+	46	5
+	+	44	25
+	+	45	22
+	+	44	25
+	+	45	22
+	+	44	15
+	+	79	0
+	+	139	5
+	+	3	19
+	+	7	8
+	+	162	4
+	+	161	0
+	+	166	34
+	+	7	9
+
+> ~/dotfiles/.config/waybar/power_menu.xml
+	*	1774599610	0
+	"	6	34
+	^	11	35
+	.	6	34
+	+	18	0
+	+	14	0
+	+	17	0
+	+	10	45
+	+	11	32
+	+	18	0
+	+	22	4
+	+	24	26
+	+	19	34
+	+	6	35
+	+	11	34
+	+	6	34
+
+> ~/dotfiles/.config/waybar/style.css
+	*	1774598535	0
+	"	27	16
+	^	27	17
+	.	28	16
+	+	222	0
+	+	1	0
+	+	1	34
+	+	1	0
+	+	140	0
+	+	1	0
+	+	140	0
+	+	1	0
+	+	140	0
+	+	139	0
+	+	135	61
+	+	136	0
+	+	120	18
+	+	134	0
+	+	25	27
+	+	17	16
+	+	28	16
+
+> /etc/pipewire/pipewire.conf
+	*	1774549194	0
+	"	1	0
+
+> ~/.config/pulse/daemon.conf
+	*	1774548921	0
+	"	1	16
+	^	1	17
+	.	1	16
+	+	1	16
+
+> ~/Рабочий стол/PortableApps/turing-smart-screen-python-3.9.7/tools/turing-smart-screen-python.service
+	*	1774462884	0
+	"	14	90
+	^	14	93
+	.	14	91
+	+	14	91
+
+> ~/Рабочий стол/PortableApps/turing-smart-screen-python-3.9.7/requirements.txt
+	*	1774461352	0
+	"	38	0
+	^	9	16
+	.	38	0
+	+	16	0
+	+	21	0
+	+	20	0
+	+	25	0
+	+	27	0
+	+	34	0
+	+	37	0
+	+	38	0
+	+	3	6
+	+	2	8
+	+	4	6
+	+	5	7
+	+	6	5
+	+	7	11
+	+	8	6
+	+	9	15
+	+	2	0
+	+	25	0
+	+	27	0
+	+	21	0
+	+	20	0
+	+	16	0
+	+	34	0
+	+	37	0
+	+	38	0
+
+> ~/.profile
+	*	1774460712	0
+	"	3	0
+	.	4	0
+	+	3	0
+	+	4	26
+	+	4	0
+
+> ~/.bashrc
+	*	1774460701	0
+	"	10	0
+	.	11	0
+	+	11	0
+
+> ~/.config/fish/config.fish
+	*	1774460686	0
+	"	9	25
+	^	9	26
+	.	9	25
+	+	9	25
+
+> /etc/pacman.d/cachyos-mirrorlist
+	*	1774034668	0
+	"	1	0
+	.	1	0
+	+	1	0
 
 > ~/dotfiles/.config/hypr/hyprpaper.conf
 	*	1771622179	0
@@ -568,116 +682,10 @@
 	*	1771585078	0
 	"	341	0
 
-> ~/dotfiles/installs.sh
-	*	1771412183	0
-	"	1	70
-	^	1	71
-	.	1	70
-	+	1	44
-	+	2	19
-	+	1	31
-	+	2	0
-	+	4	0
-	+	2	0
-	+	1	89
-	+	6	62
-	+	1	70
-
-> ~/dotfiles/.config/waybar/config.jsonc
-	*	1771410609	0
-	"	44	15
-	^	45	22
-	.	44	15
-	+	9	0
-	+	18	17
-	+	10	20
-	+	157	0
-	+	157	16
-	+	9	22
-	+	157	3
-	+	157	0
-	+	185	0
-	+	10	0
-	+	9	25
-	+	23	0
-	+	18	0
-	+	157	0
-	+	157	5
-	+	157	26
-	+	184	5
-	+	157	5
-	+	157	0
-	+	24	0
-	+	158	0
-	+	157	4
-	+	157	0
-	+	25	0
-	+	16	0
-	+	12	23
-	+	15	0
-	+	13	27
-	+	14	12
-	+	15	5
-	+	9	0
-	+	18	0
-	+	12	21
-	+	15	4
-	+	12	21
-	+	79	26
-	+	80	30
-	+	99	34
-	+	102	39
-	+	7	9
-	+	99	34
-	+	102	39
-	+	20	9
-	+	24	9
-	+	28	8
-	+	29	8
-	+	28	8
-	+	29	8
-	+	25	15
-	+	29	16
-	+	28	9
-	+	29	9
-	+	25	15
-	+	159	28
-	+	21	9
-	+	22	20
-	+	43	26
-	+	46	5
-	+	44	25
-	+	45	22
-	+	44	25
-	+	45	22
-	+	44	15
-
 > /usr/lib/sddm/sddm.conf.d/default.conf
 	*	1771089706	0
 	"	40	7
 	^	40	8
-
-> ~/dotfiles/.config/waybar/style.css
-	*	1770765800	0
-	"	17	16
-	^	17	17
-	.	17	16
-	+	221	0
-	+	1	0
-	+	1	34
-	+	1	0
-	+	139	0
-	+	1	0
-	+	139	0
-	+	1	0
-	+	139	0
-	+	138	0
-	+	134	61
-	+	135	0
-	+	119	18
-	+	133	0
-	+	25	27
-	+	17	16
 
 > ~/dotfiles/.config/kitty/kitty.conf
 	*	1770580891	0
