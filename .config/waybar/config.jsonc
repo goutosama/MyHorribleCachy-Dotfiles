@@ -3,26 +3,28 @@
     "layer": "bottom", // Waybar at top layer
     "spacing": 10, // Gaps between modules
     "modules-left": [
-        "custom/power",
-        //"custom/menu",
-        "tray",
+        "custom/menu",
+        "hyprland/workspaces",
+	      //"wlr/taskbar",
+
+        "hyprland/window",
         "hyprland/submap"
     ],
 
     "modules-center": [ 
-    	"hyprland/workspaces",
-	"wlr/taskbar"
     ],
 
     "modules-right": [
-        "pulseaudio",
+        //"pulseaudio",
         // "custom/brightness",
         //"network",
         //"power-profiles-daemon",
-	"hyprland/language",
+	      "hyprland/language",
         "keyboard-state",
+        "tray",
         //"bluetooth",
-        "clock"
+        "clock",
+        "custom/power"
         // Unused Modules
         // "idle_inhibitor",
         //"cpu",
@@ -30,10 +32,18 @@
     ],
     
     // Modules configuration
+    "hyprland/window": {
+      "format": "{title}",
+      "rewrite": {
+        "(.*) — (.*)": "$2",
+        "(.*) - (.*)": "$2",
+      }
+    },
+
     "keyboard-state": {
         "numlock": true,
         "capslock": false,
-        "format": "{icon}{name}",
+        "format": "{icon} {name}",
         "format-icons": {
             "locked": " ",
             "unlocked": " "
@@ -47,7 +57,7 @@
 
     "wlr/taskbar": {
         "format": "{icon}",
-        "icon-size": 30,
+        "icon-size": 25,
         "icon-theme": "Numix-Circle",
         "tooltip-format": "{title}",
         "on-click": "activate",
@@ -70,9 +80,9 @@
     },
 
     "tray": {
-        "icon-size": 21,
+        "icon-size": 20,
         "spacing": 5,
-        "show-passive-items": true
+        "show-passive-items": false
     },
 
     "clock": {
@@ -169,8 +179,8 @@
     },
 
     "custom/menu": {
-        "format": "{icon} Menu",
-        "format-icons": [""],
+        "format": "{icon}",
+        "format-icons": ["󰌽"],
         "tooltip": "Open Menu",
         "on-click": "wofi --show drun --style ~/.config/wofi/menu.css",
         "menu": "on-click-right",

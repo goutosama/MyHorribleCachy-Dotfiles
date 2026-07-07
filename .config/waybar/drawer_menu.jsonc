@@ -1,0 +1,12 @@
+// -*- mode: jsonc -*-
+{
+    "layer": "top", // Waybar at top layer
+    "position":"right",
+    "spacing": 10, // Gaps between modules
+    "width": 100,
+    "mode": "overlay",
+    "modules-center": [
+        "hyprland/window",
+        "hyprland/submap"
+    ]
+}
