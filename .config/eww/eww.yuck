@@ -1,0 +1,45 @@
+(include "./eww-image-cards.yuck")
+
+(defvar wallpaper "")
+(defvar wallpaper_name "")
+
+(defwidget wallpaper_picker []
+
+(box
+    :class "wallpaper-picker"
+    :orientation "v"
+
+    (image
+        :path wallpaper
+        :image-width 500
+        :image-height 280
+        :preserve-aspect-ratio true)
+
+    (label
+        :text wallpaper_name)
+
+    (box
+        :spacing 20
+
+        (button
+            :onclick "scripts/wallpaper.sh left"
+            "◀")
+
+        (button
+            :onclick "scripts/wallpaper.sh apply"
+            "Apply")
+
+        (button
+            :onclick "scripts/wallpaper.sh right"
+            "▶"))))
+
+
+(defwindow wallpaper-window
+    :monitor 0
+    :anchor "bottom center"
+    :stacking "fg"
+    :geometry (geometry
+        :width "650px"
+        :height "380px")
+
+    (wallpaper_picker))

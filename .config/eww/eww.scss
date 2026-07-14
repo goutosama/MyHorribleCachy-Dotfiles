@@ -1,0 +1,103 @@
+/* ── Переменные ───────────────────────────────── */
+$bg-dark: #1e1e2e;
+$bg-card: #313244;
+$bg-hover: #45475a;
+$text-primary: #cdd6f4;
+$text-secondary: #a6adc8;
+$accent: #89b4fa;
+$radius: 12px;
+
+/* ── Контейнер ────────────────────────────────── */
+.image-cards-container {
+  background-color: rgba($bg-dark, 0.95);
+  padding: 24px;
+  border-radius: 16px;
+  border: 1px solid rgba($accent, 0.2);
+  min-width: 300px;
+}
+
+/* ── Заголовок ────────────────────────────────── */
+.header {
+  margin-bottom: 16px;
+
+  .title {
+    font-size: 24px;
+    font-weight: bold;
+    color: $accent;
+    font-family: "JetBrains Mono", "Fira Code", monospace;
+  }
+
+  .subtitle {
+    font-size: 14px;
+    color: $text-secondary;
+    font-family: sans-serif;
+  }
+}
+
+/* ── Сетка карточек ───────────────────────────── */
+.cards-grid {
+  padding: 4px;
+}
+
+.card {
+  background-color: $bg-card;
+  border-radius: $radius;
+  overflow: hidden;
+  transition: all 0.2s ease;
+  border: 1px solid transparent;
+
+  &:hover {
+    background-color: $bg-hover;
+    border-color: rgba($accent, 0.4);
+    transform: translateY(-2px);
+  }
+}
+
+/* ── Контейнер изображения ────────────────────── */
+.card-image-container {
+  background-color: $bg-dark;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: $radius $radius 0 0;
+  transition: opacity 0.3s ease;
+
+  &:hover {
+    opacity: 0.9;
+  }
+}
+
+/* ── Информация о файле ───────────────────────── */
+.card-info {
+  background-color: $bg-card;
+}
+
+.card-name {
+  font-size: 13px;
+  color: $text-primary;
+  font-family: sans-serif;
+  font-weight: 500;
+}
+
+.card-size {
+  font-size: 11px;
+  color: $text-secondary;
+  font-family: "JetBrains Mono", monospace;
+}
+
+/* ── Скроллбар ────────────────────────────────── */
+scroll {
+  trough {
+    background-color: transparent;
+
+    slider {
+      background-color: rgba($accent, 0.3);
+      border-radius: 4px;
+      min-width: 6px;
+
+      &:hover {
+        background-color: rgba($accent, 0.5);
+      }
+    }
+  }
+}
