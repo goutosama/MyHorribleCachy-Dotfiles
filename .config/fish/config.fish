@@ -10,3 +10,5 @@ pyenv init - fish | source
 
 alias dots="$HOME/dotfiles/sync.sh"
 alias dots-adopt="$HOME/dotfiles/adopt.sh"
+
+fish_add_path /home/gouto/.spicetify

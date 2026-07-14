@@ -1,8 +1,8 @@
-sudo pacman -S hyprpolkitagent quickshell qt6-5compat otf-font-awesome hyprpaper swaync stow distrobox podman htop 
+sudo pacman -S hyprpolkitagent quickshell qt6-5compat otf-font-awesome hyprpaper swaync stow distrobox podman htop kwantum
 
-yay -S hyprqt6engine nwg-look hyprshutdown
+yay -S nwg-look hyprshutdown volctl
 
-# needed gui apps 
+# needed gui apps
 sudo pacman -S telegram-desktop vesktop blender hip-runtime-amd
 
 # plan to
