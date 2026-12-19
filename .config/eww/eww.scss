@@ -1,103 +1,122 @@
-/* ── Переменные ───────────────────────────────── */
-$bg-dark: #1e1e2e;
-$bg-card: #313244;
-$bg-hover: #45475a;
-$text-primary: #cdd6f4;
-$text-secondary: #a6adc8;
-$accent: #89b4fa;
-$radius: 12px;
+* {
+  font-family: "Symbols Nerd Font", sans-serif;
+}
 
-/* ── Контейнер ────────────────────────────────── */
-.image-cards-container {
-  background-color: rgba($bg-dark, 0.95);
-  padding: 24px;
+.wallpaper_popup {
+  background: rgba(29, 31, 40, 0.65);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  min-width: 160px;
+  min-height: 200px;
+}
+
+.icon {
+  font-family: "Symbols Nerd Font";
+  font-size: 64px;
+  padding-top: 20px;
+  animation: slideIn 1s ease-out forwards;
+}
+
+.text {
+  font-size: 18px;
+  color: #ffffff;
+}
+
+// Power Menu Stuff
+
+.powermenu {
+  background: rgba(29, 31, 40, 0.25);
+  margin: 1000px 2000px;
+}
+
+.menu {
+  background: transparent;
+  min-width: 400px;
+  border: none;
+}
+
+.powermenu label {
+  font-size: 30px;
+  font-weight: normal;
+}
+
+.powermenu .PMtitle {
+  font-size: 60px;
+  margin-bottom: 40px;
+}
+
+.powermenu button {
+  background: transparent;
+  margin: 10px;
   border-radius: 16px;
-  border: 1px solid rgba($accent, 0.2);
-  min-width: 300px;
+  border: 2px solid transparent; // Fixes jumpy resizing when hovering
 }
 
-/* ── Заголовок ────────────────────────────────── */
-.header {
-  margin-bottom: 16px;
-
-  .title {
-    font-size: 24px;
-    font-weight: bold;
-    color: $accent;
-    font-family: "JetBrains Mono", "Fira Code", monospace;
-  }
-
-  .subtitle {
-    font-size: 14px;
-    color: $text-secondary;
-    font-family: sans-serif;
-  }
+.powermenu button:hover {
+  background: rgba(29, 31, 40, 0.25);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  font-weight: bold;
 }
 
-/* ── Сетка карточек ───────────────────────────── */
-.cards-grid {
-  padding: 4px;
+// Overview Menu Stuff
+
+.overview {
+  background: rgba(29, 31, 40, 0.25);
+  margin: 1000px 2000px;
 }
 
-.card {
-  background-color: $bg-card;
-  border-radius: $radius;
-  overflow: hidden;
-  transition: all 0.2s ease;
-  border: 1px solid transparent;
-
-  &:hover {
-    background-color: $bg-hover;
-    border-color: rgba($accent, 0.4);
-    transform: translateY(-2px);
-  }
+.grid {
+  background: transparent;
+  min-width: 400px;
+  border: none;
 }
 
-/* ── Контейнер изображения ────────────────────── */
-.card-image-container {
-  background-color: $bg-dark;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  border-radius: $radius $radius 0 0;
-  transition: opacity 0.3s ease;
-
-  &:hover {
-    opacity: 0.9;
-  }
+.overview label {
+  font-size: 30px;
+  font-weight: normal;
 }
 
-/* ── Информация о файле ───────────────────────── */
-.card-info {
-  background-color: $bg-card;
+.overview .ovrtxt {
+  font-size: 50px;
+  color: rgba(205, 205, 205, 0.814);
 }
 
-.card-name {
-  font-size: 13px;
-  color: $text-primary;
-  font-family: sans-serif;
-  font-weight: 500;
+.overview .icons {
+  color: rgb(205, 205, 205);
+  letter-spacing: 10px;
 }
 
-.card-size {
-  font-size: 11px;
-  color: $text-secondary;
-  font-family: "JetBrains Mono", monospace;
+.overview button {
+  background: rgba(0, 0, 0, 0.256);
+  padding: 40px 90px 55px 90px;
+  margin: 20px;
+  border-radius: 16px;
+  border: 2px solid rgba(255, 255, 255, 0.1);
 }
 
-/* ── Скроллбар ────────────────────────────────── */
-scroll {
-  trough {
-    background-color: transparent;
+.overview button:hover {
+  background: rgba(29, 31, 40, 0.25);
+  border: 2px solid rgba(255, 255, 255, 0.1);
+  font-weight: bold;
+}
 
-    slider {
-      background-color: rgba($accent, 0.3);
-      border-radius: 4px;
-      min-width: 6px;
+// Minimap stuff
 
-      &:hover {
-        background-color: rgba($accent, 0.5);
-      }
-    }
-  }
+.minimap {
+  background-color: transparent;
+}
+
+.minimap button {
+  background: black;
+  padding: 10px 25px 10px 25px;
+  margin: 10px;
+  border-radius: 6px;
+  border: 2px solid #000;
+}
+
+.minimap button.active {
+  border: 2px solid #5adecd;
+  border-radius: 6px;
+  color: #5adecd;
+  background: rgba(255, 255, 255, 0.221);
 }

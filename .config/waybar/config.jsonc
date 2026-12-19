@@ -30,7 +30,12 @@
         //"cpu",
         //"memory"
     ],
-    
+   
+    "hyprland/workspaces": {
+      "update-active-window": true,
+      "move-to-monitor": true,
+    },
+
     // Modules configuration
     "hyprland/window": {
       "format": "{title}",
@@ -88,10 +93,6 @@
     "clock": {
         "format": "{:%a %d %b | %H:%M}",
         "tooltip-format": "<big><tt><small>{calendar}</small></tt></big>",
-        "calendar": {
-            "mode": "month"
-        }
-        
     },
 
     "power-profiles-daemon": {

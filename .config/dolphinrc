@@ -1,5 +1,8 @@
 MenuBar=Disabled
 
+[DetailsMode]
+PreviewSize=32
+
 [General]
 Version=202
 ViewPropsTimestamp=2026,2,7,20,5,19.119

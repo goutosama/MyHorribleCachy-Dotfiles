@@ -29,13 +29,16 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("waybar &")
 	hl.exec_cmd("swaync")
 	hl.exec_cmd("awww-daemon")
-	hl.exec_cmd("volctl &")
 
 	hl.exec_cmd("rclone mount onedrive: ~/OneDrive --vfs-cache-mode writes &")
 	hl.exec_cmd("~/Desktop/PortableApps/turing-smart-screen-python-3.9.7/tools/startup.sh &")
 	hl.exec_cmd("taskchampion-sync-server \
     --listen 0.0.0.0:1488\
     --data-dir ~/.local/share/taskchampion-sync")
+
+	hl.timer(function()
+		hl.exec_cmd("volctl")
+	end, { timeout = 1000, type = "oneshot" })
 end)
 -- Environment variables
 
@@ -333,7 +336,33 @@ hl.bind("SHIFT + PRINT", hl.dsp.exec_cmd("hyprshot -m window"))
 hl.bind("PRINT", hl.dsp.exec_cmd("hyprshot -m region"))
 hl.bind(mainMod .. " + PRINT", hl.dsp.exec_cmd("hyprshot -m output"))
 
-hl.bind(mainMod .. " + SPACE + w", hl.dsp.exec_cmd("pkill waypaper || waypaper"))
+-- to hell this man
+hl.bind(mainMod .. " + SHIFT + w", hl.dsp.exec_cmd("pkill waypaper || waypaper"))
+-- local switchedWS = {}
+-- local monitors = hl.get_monitors()
+-- local wp_picker_enabled = false
+--
+-- hl.bind(mainMod .. " + SHIFT + w", function()
+-- 	if not wp_picker_enabled then
+-- 		hl.dispatch(hl.dsp.exec_cmd("waypaper"))
+-- 		hl.on("window.open", function()
+-- 			hl.dsp.focus({ window = "class:waypaper" })
+-- 			hl.dsp.window.move({ workspace = "99" })
+-- 		end)
+-- 		for i, mon in ipairs(monitors) do
+-- 			switchedWS[i] = hl.get_active_workspace(mon)
+-- 			hl.dispatch(hl.dsp.workspace.move({ workspace = tostring(99 + i), monitor = mon }))
+-- 		end
+-- 		wp_picker_enabled = true
+-- 	else
+-- 		for i, mon in ipairs(monitors) do
+-- 			hl.dispatch(hl.dsp.workspace.move({ workspace = switchedWS[i], monitor = mon }))
+-- 		end
+-- 		switchedWS = {}
+-- 		hl.dsp.exec_cmd("pkill waypaper")
+-- 		wp_picker_enabled = false
+-- 	end
+-- end)
 
 -- Windows and workspaces
 -- See https://wiki.hypr.land/Configuring/Basics/Window-Rules/
